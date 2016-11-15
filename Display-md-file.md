@@ -1,1 +1,0 @@
-https://github.com/jmp407/-work-/blob/master/wherewasi.md
